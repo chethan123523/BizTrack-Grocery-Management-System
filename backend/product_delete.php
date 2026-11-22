@@ -18,8 +18,8 @@ $stmt3 = $conn->prepare("DELETE FROM products WHERE product_name=?");
 $stmt3->bind_param("s", $product);
 
 if($stmt3->execute()){
-    echo "success";
+    echo "Success";
 } else {
-    echo "error";
+    echo "Error";
 }
 ?>
