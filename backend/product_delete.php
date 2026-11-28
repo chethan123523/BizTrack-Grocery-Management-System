@@ -13,7 +13,7 @@ $stmt2 = $conn->prepare("DELETE FROM stock WHERE product_name=?");
 $stmt2->bind_param("s", $product);
 $stmt2->execute();
 
- delete from product
+delete from product
 $stmt3 = $conn->prepare("DELETE FROM products WHERE product_name=?");
 $stmt3->bind_param("s", $product);
 
