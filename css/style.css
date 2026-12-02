@@ -11,7 +11,7 @@
 body {
   background-color: #f4f6f9;
   color: #333;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 /* ================= DASHBOARD ================= */
@@ -28,7 +28,7 @@ body {
 .dash-card,
 .dash-card-danger {
   background: #fff;
-  padding: 20px;
+  padding: 21px;
   border-radius: 11px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   text-align: center;
@@ -38,7 +38,7 @@ body {
 /* Titles */
 .dash-card h4,
 .dash-card-danger h4 {
-  margin-bottom: 10px;
+  margin-bottom: 11px;
   font-size: 16px;
   color: #333;
 }
@@ -46,7 +46,7 @@ body {
 /* Values */
 .dash-card p,
 .dash-card-danger p {
-  font-size: 22px;
+  font-size: 21px;
   margin: 0;
 }
 
