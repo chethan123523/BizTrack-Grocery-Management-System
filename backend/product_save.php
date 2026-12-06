@@ -55,6 +55,6 @@ try {
     echo json_encode(["status" => "success"]);
 
 } catch (Exception $e) {
-    echo json_encode(["status" => "error"]);
+    echo json_encode(["status" => "erroe"]);
 }
 ?>
