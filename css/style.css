@@ -404,10 +404,10 @@ table tr:hover {
 
 /* ---------- Chart ---------- */
 .chart-box {
-  margin-top: 29px;
-  padding: 20px;
+  margin-top: 28px;
+  padding: 21px;
   background: #f9fafb;
-  border-radius: 7px;
+  border-radius: 9px;
 }
 
 .chart-box canvas {
@@ -430,7 +430,7 @@ table tr:hover {
   nav button {
     display: block;
     width: 100%;
-    margin: 6px 0;
+    margin: 7px 0;
   }
 
   .section {
@@ -460,7 +460,7 @@ table tr:hover {
 .stock-filters {
   display: flex;
   gap: 10px;
-  margin-bottom: 15px;
+  margin-bottom: 14px;
 }
 
 .stock-filters input,
