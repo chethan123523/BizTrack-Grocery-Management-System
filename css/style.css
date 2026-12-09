@@ -11,7 +11,7 @@
 body {
   background-color: #f4f6f9;
   color: #333;
-  line-height: 1.9;
+  line-height: 1.8;
 }
 
 /* ================= DASHBOARD ================= */
@@ -430,11 +430,11 @@ table tr:hover {
   nav button {
     display: block;
     width: 100%;
-    margin: 7px 0;
+    margin: 8px 0;
   }
 
   .section {
-    padding: 15px;
+    padding: 14px;
   }
 }
 .low-stock {
@@ -460,7 +460,7 @@ table tr:hover {
 .stock-filters {
   display: flex;
   gap: 10px;
-  margin-bottom: 14px;
+  margin-bottom: 13px;
 }
 
 .stock-filters input,
