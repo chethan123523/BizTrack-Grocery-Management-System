@@ -20,6 +20,6 @@ $stmt3->bind_param("s", $product);
 if($stmt3->execute()){
     echo "Success";
 } else {
-    echo "Error";
+    echo "Errors";
 }
 ?>
