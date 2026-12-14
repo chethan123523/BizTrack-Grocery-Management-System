@@ -1,7 +1,7 @@
 <?php
 include "db.php";
 
-header("Content-Type: text/plain"); // 🔥 IMPORTANT
+header("Content-Type: text/plain"); // 
 
 if (!isset($_GET['id'])) {
     echo "error";
