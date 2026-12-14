@@ -28,7 +28,7 @@ if ($res && $res->num_rows > 0) {
     ");
 
     if ($del1 && $del2) {
-        echo "success"; // 🔥 EXACT STRING
+        echo "success"; // 
     } else {
         echo "error";
     }
