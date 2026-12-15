@@ -24,7 +24,7 @@ if ($result && $result->num_rows > 0) {
             $slowList[] = $row['product_name'];
             $slow++;
         }
-        elseif ($sold <= 20) {
+        elseif ($sold <= 21) {
             $normalList[] = $row['product_name'];
             $normal++;
         }
