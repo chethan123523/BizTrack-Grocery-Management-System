@@ -5,7 +5,7 @@ include "db.php";
 $fastList = $slowList = $normalList = $deadList = [];
 $fast = $slow = $normal = $dead = 0;
 
-// Fetch all products
+
 $sql = "SELECT * FROM products";
 $result = $conn->query($sql);
 
