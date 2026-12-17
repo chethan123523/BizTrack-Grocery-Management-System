@@ -12,7 +12,7 @@ while($row = $result->fetch_assoc()){
     $data[] = $row;
 }
 
-// Handle empty table with placeholder
+// 
 if(empty($data)){
     $data[] = [
         "report_date" => "No Data",
