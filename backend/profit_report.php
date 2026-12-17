@@ -80,7 +80,7 @@ $change = $prevNetProfit != 0
 
 // ===================== RESPONSE =====================
 $response = [
-    "reportId" => rand(1000,9999),
+    "reportId" => rand(1001,9999),
     "reportTime" => date("Y-m-d H:i:s"),
     "totalPurchase" => round($totalPurchase,2),
     "totalSales" => round($totalSales,2),
