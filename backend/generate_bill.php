@@ -10,7 +10,7 @@ $total_amount = $data["total_amount"] ?? 0;
 $items = $data["items"] ?? [];
 
 if (empty($items)) {
-    echo json_encode(["status"=>"error", "message"=>"No items"]);
+    echo json_encode(["status"=>"error", "message"=>"No Items"]);
     exit;
 }
 
