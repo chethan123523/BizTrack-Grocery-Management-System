@@ -21,7 +21,7 @@ body {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 21px;
-  margin-top: 21px;
+  margin-top: 22px;
 }
 
 /* Base card */
