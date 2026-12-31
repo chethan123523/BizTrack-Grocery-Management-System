@@ -12,7 +12,7 @@ while($row = $result->fetch_assoc()){
     $data[] = $row;
 }
 
-// 
+
 if(empty($data)){
     $data[] = [
         "report_date" => "No Data",
