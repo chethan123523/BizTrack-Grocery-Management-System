@@ -12,7 +12,7 @@ $result = $conn->query($sql);
 if ($result && $result->num_rows > 0) {
     while ($row = $result->fetch_assoc()) {
 
-        // SAFETY FIX (IMPORTANT)
+       
         $sold = isset($row['total_sold']) ? (int)$row['total_sold'] : 0;
 
         // CLASSIFICATION
@@ -35,7 +35,7 @@ if ($result && $result->num_rows > 0) {
     }
 }
 
-// Prepare JSON response
+
 $response = [
     "fast" => $fast,
     "slow" => $slow,
