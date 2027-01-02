@@ -9,7 +9,7 @@ $start = $data['startDate'] ?? '';
 $end = $data['endDate'] ?? '';
 
 if (!$start || !$end) {
-    echo json_encode(["error" => "Start date or End date missing"]);
+    echo json_encode(["error" => "Start Date or End Date missing"]);
     exit;
 }
 
