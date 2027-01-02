@@ -1,6 +1,6 @@
 <?php
 header("Content-Type: application/json");
-require 'db.php'; // Make sure your DB connection file is correct
+require 'db.php'; 
 
 // Read JSON input
 $data = json_decode(file_get_contents('php://input'), true);
