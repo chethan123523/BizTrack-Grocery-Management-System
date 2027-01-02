@@ -2,7 +2,7 @@
 header("Content-Type: application/json");
 require "db.php";
 
-// Get filter
+
 $filter = $_GET['filter'] ?? 'all';
 
 if($filter == "expiring"){
