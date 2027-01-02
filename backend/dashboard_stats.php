@@ -91,7 +91,7 @@ $res = $conn->query("
 SELECT bill_id,customer_name, bill_date, total_amount, payment_mode
 FROM bills
 ORDER BY bill_date DESC
-LIMIT 5
+LIMIT 4
 ");
 
 $transactions = [];
